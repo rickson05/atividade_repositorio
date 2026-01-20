@@ -7,5 +7,20 @@
 </head>
 <body>
     <h1>bem-vindo ao projeto</h1>
+     <form action = "calcula.php" method="POST">
+        <label>nome</label>
+            <input type="text" name="nome">
+        
+        <label>quantidade de tarefa</label>
+            <input type="number" name="tarefa">
+
+        <label>quantidade de atraso</label>
+            <input type="number" name="atraso">
+
+        <label>setor do funcinário</label>
+            <input type="number" name="setor">
+
+            <button type="submit">enviar</button>
+    </form>
 </body>
 </html>
